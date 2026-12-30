@@ -1,96 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script defer src="/_vercel/insights/script.js"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@exampledev/new.css@1.1.2/new.min.css"
-    />
-    <title>Vercel HTML Starter</title>
-    <meta
-      name="description"
-      content="High-performance HTML based website template."
-    />
-  </head>
-  <body>
-    <h1>Vercel HTML Starter</h1>
-    <p>
-      This template is a simple, but powerful single
-      <code>index.html</code> file deployed to
-      <a href="https://vercel.com">Vercel</a>. When your site is deployed, all
-      static assets (like HTML, JavaScript, CSS, images, and more) are deployed
-      globally to every
-      <a href="https://vercel.com/docs/concepts/edge-network/overview"
-        >Vercel Edge Network</a
-      >
-      region.
-    </p>
-    <h2>Simple, privacy-friendly analytics</h2>
-    <p>
-      Want to understand your visitor traffic? Vercel Analytics gives you
-      first-party, privacy-friendly traffic analytics for your HTML site. This
-      template is already configured using the following script:
-    </p>
-    <pre><code>&lt;script defer src="/_vercel/insights/script.js"&gt;&lt;/script&gt;</code></pre>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/analytics">Vercel Analytics</a>.
-    </p>
-    <h2>Integrated with git</h2>
-    <p>
-      Deploying updates to your site is as simple as
-      <code>git push</code> thanks to Vercel's advanced
-      <a href="https://vercel.com/docs/concepts/git">Git Integration</a>.
-      Support for GitHub, GitLab, Bitbucket is zero-configuration, and with the
-      flexible Vercel CLI and API, you can integrate with any tool possible.
-    </p>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/git">Git Integration</a>.
-    </p>
-    <h2>Fast <code>gzip</code> compression</h2>
-    <p>
-      To help ensure the smallest possible file sizes for your static assets,
-      the Vercel Edge Network compresses files by default using
-      <code>gzip</code>. You can also optionally use
-      <code>brotli</code> compressesion if you prefer.
-    </p>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/edge-network/compression"
-        >compression</a
-      >.
-    </p>
-    <h2>Advanced routing configuration</h2>
-    <p>
-      Vercel gives you a variety of ways to configure the routing of your
-      website. For example, adding redirects, rewrites, or headers to your page.
-      While you can use <code>vercel.json</code> to define these through JSON,
-      you can also express your routing configuration as code using
-      <a href="https://vercel.com/docs/concepts/functions/edge-middleware"
-        >Vercel Edge Middleware</a
-      >.
-    </p>
-    <p>
-      Middleware runs before the
-      <a href="https://vercel.com/docs/concepts/edge-network/caching"
-        >Vercel Edge Network Cache</a
-      >, so you can configure routing exactly as your application needs. For
-      example, this template uses <code>middleware.js</code> defined in the root
-      of the repository to add additional security headers to the site:
-    </p>
-    <pre><code>referrer-policy: origin-when-cross-origin
-strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-content-type-options: nosniff
-x-dns-prefetch-control: on
-x-frame-options: DENY</code></pre>
-    <p>
-      Learn more about
-      <a href="https://vercel.com/docs/concepts/functions/edge-middleware"
-        >Vercel Edge Middleware</a
-      >.
-    </p>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy · BlurVision</title>
+<meta name="description" content="How the BlurVision Chrome extension handles page content, screenshots and site preferences on your device.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#22233c;background:#fbfbff;font:17px/1.63 system-ui,'Segoe UI',sans-serif}
+header{background:radial-gradient(ellipse at 100% 125%,#12577b,transparent 55%),linear-gradient(125deg,#101125,#231949);color:white}
+section,main,footer{width:min(100% - 44px,740px);margin:auto}
+section{padding:36px 0 44px}
+.logo{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:700;letter-spacing:-.8px}
+img{width:48px;height:48px}
+h1,h2{line-height:1.15;letter-spacing:-.035em}
+h1{font-size:clamp(38px,6vw,58px);margin:30px 0 12px}
+.meta{font-size:15px;color:#dbd9fe}
+main{padding:36px 0 40px}
+h2{font-size:23px;margin:32px 0 10px;color:#1f1b48}
+p{margin:0 0 12px}
+.lead{font-size:20px;line-height:1.5;padding-left:19px;border-left:4px solid #7454df;color:#282053}
+footer{border-top:1px solid #d6d4e8;padding:22px 0 34px;color:#565370;font-size:15px}
+@media print{header,body{background:white;color:black}.meta{color:#393355}section{padding:0}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<header><section>
+<div class="logo"><img src="icon.png" alt="">BlurVision</div>
+<h1>Privacy policy</h1>
+<div class="meta">Chrome extension · Version 1.6.0 · Updated December 30, 2026</div>
+</section></header>
+<main>
+<p class="lead">BlurVision applies blur effects on your device. The extension does not send your browsing activity, settings or screenshots to the developer or third parties.</p>
+<h2>What BlurVision reads on a page</h2>
+<p>BlurVision runs on supported HTTP and HTTPS pages, including embedded frames. It uses the site’s hostname to check which blur rules apply. When you open the popup, it reads the active tab’s address to show the current site and let you change its rule.</p>
+<p>To find content to blur, the extension examines page elements and their styles, including images, videos, backgrounds and buttons. It responds to page changes, pointer movements and clicks so that it can reveal content on hover and apply your individual selections. It does not keep a log of the pages you visit or your interactions.</p>
+<h2>What stays in your Chrome profile</h2>
+<p>BlurVision uses Chrome’s local extension storage to remember your blur strength, media choices, hover and shortcut preferences, on/off state and default site behavior. When you save a site rule, it stores the hostname and your choice to always or never blur that site.</p>
+<p>You can change preferences in the popup and delete saved rules under <strong>Manage sites</strong>. Use <strong>Reset page</strong> in the image manager to clear individual selections on the current page. Removing the extension clears its local settings.</p>
+<h2>When you capture a screenshot</h2>
+<p>Only when you select <strong>Capture</strong> does BlurVision take a screenshot of the visible part of your active tab. The image may include personal information displayed on the screen. The editor holds it in memory while the popup is open so you can blur areas and optionally add a watermark.</p>
+<p><strong>Save PNG</strong> downloads the edited copy to your device. Closing the popup discards the in-memory capture. Files you saved remain until you delete them yourself. Blur is a visual effect. Permanently redact sensitive details before sharing an image.</p>
+<h2>Sharing and advertising</h2>
+<p>The extension uses this information only to provide its blur controls and screenshot editor. It does not sell or share user data, use it for advertising, or include third-party analytics.</p>
+<h2>Privacy questions</h2>
+<p>Contact dreamstar using the developer contact email on BlurVision’s Chrome Web Store listing.</p>
+</main>
+<footer>BlurVision by dreamstar</footer>
+</body>
 </html>
